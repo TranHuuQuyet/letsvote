@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LetsVote.Api/LetsVote.Api.csproj" />
+    <Project Path="src/LetsVote.Application/LetsVote.Application.csproj" />
+    <Project Path="src/LetsVote.Domain/LetsVote.Domain.csproj" />
+    <Project Path="src/LetsVote.Infrastructure/LetsVote.Infrastructure.csproj" />
+  </Folder>
+</Solution>
